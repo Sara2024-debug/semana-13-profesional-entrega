@@ -1,0 +1,9 @@
+ID,Caso de prueba,Datos usados,Resultado esperado,Resultado obtenido,Paso,Evidencia
+P01,Formulario vacío,Sin datos,Mostrar errores en campos obligatorios,Mostró errores en todos los campos obligatorios,Aprobado,captura_02_formulario_error.png
+P02,Nombre inválido,Ana 123,Rechazar números en el nombre,Mostró error de nombre,Aprobado,captura_02_formulario_error.png
+P03,Documento inválido,12A,Rechazar letras,Mostró error de documento,Aprobado,captura_02_formulario_error.png
+P04,Edad inválida,13,Rechazar edad menor a 14,Mostró error de edad mínima,Aprobado,captura_02_formulario_error.png
+P05,Celular inválido,300abc,Rechazar letras,Mostró error de celular,Aprobado,captura_02_formulario_error.png
+P06,Correo inválido,ejemplo@correo.com,Rechazar correo de ejemplo,Mostró error de correo personal real,Aprobado,captura_02_formulario_error.png
+P07,Registro válido,Datos completos,Guardar en tabla,Guardó registro correctamente,Aprobado,captura_03_registro_correcto.png
+P08,Registro duplicado,Mismo documento,Rechazar duplicado,No guardó registro repetido,Aprobado,captura_04_duplicado.png
